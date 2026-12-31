@@ -19,6 +19,6 @@ Open http://localhost:8000. No dependencies or build command are required.
 - `js/portfolio.js`: progressive-enhancement mobile menu and project filters
 - `favicon.png`: locally hosted favicon
 
-The contact links point to the public GitHub profile. There is no form backend or tracking script. Project illustrations are conceptual diagrams rather than screenshots or live monitoring data. Learning topics are distinguished from completed project work.
+The contact links point to the owner's email, WhatsApp and public GitHub profile. There is no form backend or tracking script. Project illustrations are conceptual diagrams rather than screenshots or live monitoring data. Learning topics are distinguished from completed project work; the AWS EC2 lab is described as historical.
 
 Deploy to Vercel as a static site. Review the preview from the redesign branch before merging to the production branch.
